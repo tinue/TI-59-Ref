@@ -69,7 +69,8 @@ resistor next to it, beside a 47 µF tantalum and a TO-92 transistor.
   between D0 and KP. Without D0 the TI-58C ROM moved the printer-present test
   to D10 and rebuilt its idle loop around it.
 - Datamath's TP0240/TMC0580 pages list the TI-58C with a TP0240 and a D0
-  bond-out and say it does not use the oscillator; the boards show otherwise.
+  bond-out and say it does not use the oscillator; the boards show otherwise. Reported to the museum's curator, who
+  agreed to correct the pages (2026-11-28).
 - Not known: which of the two dies wires CLK to pin 14 (no D0 pulses seen, so
   neither drives D0 there), which parts set the rate, the nominal rate, and what
   moves it between sessions.

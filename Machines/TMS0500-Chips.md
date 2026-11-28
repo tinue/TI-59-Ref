@@ -204,7 +204,7 @@ use is prohibited.
 ## Where Datamath and the hardware disagree
 
 - **TI-58C clock.** Datamath: TI-58/58C/59 bond D0 to pin 14 and leave the DSCOM oscillator off. Measured on a TI-58C:
-  no clock chip on the board, pin 14 carries the oscillator node, no D0 ([Clocks.md](Clocks.md)).
+  no clock chip on the board, pin 14 carries the oscillator node, no D0 ([Clocks.md](Clocks.md)). Reported to the museum's curator, who agreed to correct the pages (2026-11-28).
 - **TP0335 package.** Datamath shows the TP0240 as an 8-pin DIP; on the own TI-59 the PHI pins of its TP0335 were pins
   4 and 10, so that part has a larger package (unverified which).
 - **TI-58 vs TI-59 detection.** Datamath: "the TI-58 is identified by a diode between D7–KR, the TI-59 detects the card

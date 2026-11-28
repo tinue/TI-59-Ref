@@ -19,7 +19,7 @@ remove it here.
 |---|---|---|
 | "Clear COND" | [CPU/TMC0501-Instruction-Set.md](CPU/TMC0501-Instruction-Set.md) (carried over) says `JNC +1` (`1002`) clears COND to 0; [CPU/TMC0501-Registers.md](CPU/TMC0501-Registers.md) says "clear COND" in the listings means restore it to 1. | Trace `1002` in the emulator; check the instruction against US 4,153,937. |
 | `RAM.OP` op 2 | Sladký: "clear 1 RAM register"; the ROM and a real TI-59 test suggest it clears the whole RAM ([CPU/TMC0501-Registers.md](CPU/TMC0501-Registers.md#two-cycle-memory-operations)). | Run the reset routine's `RAM.OP` op 2 with another address on a real unit (e.g. via a fast-mode program). |
-| TI-58C clock source | Datamath: TI-58/58C/59 bond D0 to DSCOM pin 14, oscillator off. Measured on a TI-58C: pin 14 is the oscillator node, no D0, no clock chip ([Machines/Clocks.md](Machines/Clocks.md)). | Open a second TI-58C; continuity of pin 14 to D0 elsewhere on the board. |
+| TI-58C clock source | Datamath: TI-58/58C/59 bond D0 to DSCOM pin 14, oscillator off. Measured on a TI-58C: pin 14 is the oscillator node, no D0, no clock chip ([Machines/Clocks.md](Machines/Clocks.md)). Reported to the museum's curator, who agreed to correct the pages (2026-11-28). | Remove this row once the Datamath pages are corrected; a second TI-58C would confirm the board. |
 | TP0335 package | Datamath shows the TP0240 family as 8-pin; the own TI-59's TP0335 has its PHI outputs on pins 4 and 10 | Photograph and count the pins. |
 | Card bank format | [Card-Reader/Card-Reader.md](Card-Reader/Card-Reader.md) carries Sladký's table over; not checked against the ROM's card routines. | Compare with `TI-59-ROM/disasm/TI59-ROM-Guide.md` § "Magnetic cards". |
 
