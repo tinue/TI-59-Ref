@@ -1,0 +1,93 @@
+# Catalogue of the primary sources behind this repository.
+# `id` is what documents cite, as [S:<id> p.<n>] (see CONVENTIONS.md). `local` is where the maintainer's scan lives;
+# the scans are not in git (copyright). A source without `local` is one the maintainer does not hold as a file.
+sources:
+  - id: SM-5859
+    title: "TI Programmable 58/59 Service Manual (Texas Instruments)"
+    rank: 2
+    local: "~/SynologyDrive/Dokumente/PDF/Vintage/TI/manuals/TI 59-service-manual.pdf"
+    note: "70 PDF pages. Theory of operation, voltages (p.3), clock tolerance (pp.4-5), keyboard (pp.7-8), display (pp.9-10), card reader (pp.11-14), printer interface and bus timing (pp.15-22), board revisions (pp.23-24), layouts (pp.47-49). Read with the pages parameter, at most 20 per call."
+  - id: SLADKY-HW
+    title: "Hynek Sladky, HW guide for calculators TI-58/59 (also titled 'Calculators TI-58/59 HW programming guide'), 2014"
+    rank: 4
+    local: "~/SynologyDrive/Dokumente/PDF/Vintage/TI/manuals/TI_58_59-HW-manual.pdf"
+    url: "https://ti58c.phweb.me/download/system/TI_58_59-HW-manual.pdf"
+    note: "Reverse-engineered: instruction set, SCOM register table, HOLD (pp.7, 20-21), card reader KR pin (p.2), clock (p.6). Archived web page: https://web.archive.org/web/20240818211248/https://hsl.wz.cz/ti_59.htm"
+  - id: US3900722
+    title: "US Patent 3,900,722, multi-chip calculator system (TMC0501 family, HOLD pipeline)"
+    rank: 2
+    url: "https://patents.google.com/patent/US3900722A/en"
+    note: "OCR of the Google Patents scan; subscripts must be read from the page images."
+  - id: US3909626
+    title: "US Patent 3,909,626 (PC-100 printer interface)"
+    rank: 2
+    url: "https://patents.google.com/patent/US3909626A/en"
+  - id: US4006455
+    title: "US Patent 4,006,455 (magnetic card reader, TMC0594)"
+    rank: 2
+    url: "https://patents.google.com/patent/US4006455A/en"
+    note: "HOLD stall during card read/write; self-clocking 'ones' and 'zeros' tracks per channel."
+  - id: US4153937
+    title: "US Patent 4,153,937 (TMC0501 instruction set, printer character codes, Table VII)"
+    rank: 2
+    url: "https://patents.google.com/patent/US4153937A/en"
+  - id: DM-TP0240
+    title: "Datamath Calculator Museum, TP0240 clock chip"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TP0240.htm"
+    note: "TP0240/TP0300/TP0301/TP0301A/TP0335; TI-59 455 kHz, TI-58 384 kHz ceramic resonator, +-1%; PHI = f/2 running, f/8 idle. Lists the TI-58C with a TP0240, which its board does not have."
+  - id: DM-TMC0580
+    title: "Datamath Calculator Museum, TMC0580 DSCOM"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0580.htm"
+    note: "2,560 words; clock generator on the CLK pad, shared with D0 on pin 14; chip select by the top three address bits."
+  - id: DM-TMC0560
+    title: "Datamath Calculator Museum, TMC0560 family (BROM; TMC0573 pinout)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0560.htm"
+  - id: DM-TMC0540
+    title: "Datamath Calculator Museum, TMC0540 CROM (Solid State Software modules)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0540.htm"
+    note: "5,000 x 8 bit, commands LOAD PC / FETCH / FETCH HIGH / UNLOAD PC, module list, memory map, key code table."
+  - id: DM-TMC0594
+    title: "Datamath Calculator Museum, TMC0594 magnetic card reader"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0594.htm"
+    note: "Card speed 2.3 in/s nominal, 2.0-2.5 functional."
+  - id: DM-PC100
+    title: "Datamath Calculator Museum, PC-100C printer cradle and the TMC0250 printer/display chip"
+    rank: 4
+    url: "http://www.datamath.org/"
+    note: "PC-100A/C with TMC0250; TMC0561/TMC0569 BROMs in the PC-100/100A/100B (SR-52/SR-56 support), removed in the PC-100C; TMC0251 in the PC-100 for SR-51/52/56. Text copy in TI-59-Material (PC100C/TMC0251.txt)."
+  - id: PPC-NOTES
+    title: "TI PPC Notes (TI PPC Club newsletter), 1977-1984"
+    rank: 4
+    local: "~/SynologyDrive/Dokumente/PDF/Vintage/TI/ppc-notes/ppc/"
+    note: "Fast mode (V9N3 p18-21, Ristanovic), HIR, synthetic programming. Index in TI-59-Material."
+  - id: 52NOTES
+    title: "52-Notes (SR-52 / TI-59 users newsletter, Richard Vanderburgh)"
+    rank: 4
+    note: "HIR first explained in V2N9, more in V2N10. Copies in TI-59-Material (ppc-notes/52notes)."
+  - id: DISPLAY-NL
+    title: "DISPLAY, German PPC newsletter (Heinrich Schnepf)"
+    rank: 4
+    note: "Discovery of HIR (op 82) access to the pending arithmetic registers."
+  - id: LARINI-SP
+    title: "Claudio Larini, Programmazione Sintetica (Italian)"
+    rank: 4
+    url: "https://www.claudiolarini.altervista.org/pdf/texas/Programmazione-Sintetica.pdf"
+    note: "Synthetic programming on the TI-58/59. An English working translation is in TI-59-Material (not published)."
+  - id: HHC2015-FAST
+    title: "Gene Wright, TI-58/58C/59 Fast Mode Documentation (HHC 2015)"
+    rank: 4
+    url: "https://hhuc.us/2015/"
+  - id: TI59-ROM
+    title: "TI-59-ROM: ROM dumps (Datamath recorder, 2023) and the annotated listings"
+    rank: 1
+    url: "https://github.com/tinue/TI-59-ROM"
+    note: "Cited as [ROM:TI-59-ROM/disasm/<file>@<addr>]."
+  - id: HW-OWN
+    title: "Measurements on the maintainer's units and on other owners' videos, 2026 (see Measurements/Methods-and-Units.md)"
+    rank: 1
+    note: "Cited as [HW:<date> <unit>]."
