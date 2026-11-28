@@ -5,7 +5,7 @@ Scope: TI-58C
 Sources: PPC-NOTES (V5N7)
 Status: draft
 
-*Carried over from the first analysis of the ROM (TI-59-Research, 2026) and not re-checked against the current listings. Where it disagrees with [Memory-Map.md](Memory-Map.md), the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
+*Carried over from the first analysis of the ROM (2026, kept in the private TI-59-Material) and not re-checked against the current listings. Where it disagrees with [Memory-Map.md](Memory-Map.md), the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
 
 ## The quirk
 

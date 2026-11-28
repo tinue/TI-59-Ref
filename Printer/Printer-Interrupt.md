@@ -5,7 +5,7 @@ Scope: TI-59, TI-58, TI-58C
 Sources: TI-59-ROM/disasm/printerinterrupt.md, PPC-NOTES
 Status: draft
 
-*Carried over from the first analysis of the ROM (TI-59-Research, 2026) and not re-checked against the current listings. Where it disagrees with `TI-59-ROM/disasm/printerinterrupt.md`, the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
+*Carried over from the first analysis of the ROM (2026, kept in the private TI-59-Material) and not re-checked against the current listings. Where it disagrees with `TI-59-ROM/disasm/printerinterrupt.md`, the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
 
 How the code is made and how it works in the ROM: `TI-59-ROM/disasm/printerinterrupt.md`. Dot timing revealed by it: [PC-100-Timing.md](PC-100-Timing.md).
 

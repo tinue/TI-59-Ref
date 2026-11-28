@@ -5,7 +5,7 @@ Scope: TI-59, TI-58, TI-58C
 Sources: SM-5859 pp.9-10, observation of a real TI-59
 Status: draft
 
-*Carried over from the first analysis of the ROM (TI-59-Research, 2026) and not re-checked against the current listings. Where it disagrees with [Display.md](Display.md), the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
+*Carried over from the first analysis of the ROM (2026, kept in the private TI-59-Material) and not re-checked against the current listings. Where it disagrees with [Display.md](Display.md), the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
 
 ## 1. REAL HARDWARE
 

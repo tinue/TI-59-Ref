@@ -2,10 +2,10 @@
 
 Summary: How the ROM blinks the display after an error on the TI-59 and TI-58C: the IDLE and RUN phases, the inner idle loop, and the differences between the two ROMs.
 Scope: TI-59, TI-58C
-Sources: traces of the early emulator (TI-59-Research, 2026)
+Sources: traces of the early emulator (2026)
 Status: draft
 
-*Carried over from the first analysis of the ROM (TI-59-Research, 2026) and not re-checked against the current listings. Where it disagrees with the annotated listings in TI-59-ROM, the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
+*Carried over from the first analysis of the ROM (2026, kept in the private TI-59-Material) and not re-checked against the current listings. Where it disagrees with the annotated listings in TI-59-ROM, the other document wins; known conflicts are in [../Open-Questions.md](../Open-Questions.md).*
 
 Measured blink periods and why the printer changes them: [../Measurements/Timing-Measurements.md](../Measurements/Timing-Measurements.md).
 
