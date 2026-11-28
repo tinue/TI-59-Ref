@@ -15,9 +15,9 @@ Addresses `1800`–`1FFF` are not populated.
 
 | Model | Registers | RAM chips | Top (BCD, SCOM[13] nibbles 5–3) | Default partition |
 |---|---|---|---|---|
-| TI-59 | 120 × 16 nibbles | TMC0598 | 119 | 479.59 |
-| TI-58 | 60 | | 59 | 239.29 |
-| TI-58C | 60 + raw cells 60–63 | TC5047AP behind a TMC0591 interface | 59 | 239.29 |
+| TI-59 | 120 × 16 nibbles | 4 × TMC0598 (240 × 8 bits each) | 119 | 479.59 |
+| TI-58 | 60 | 2 × TMC0598 (240 × 8 bits each) | 59 | 239.29 |
+| TI-58C | 60 + raw cells 60–63 | 1 K × 4 CMOS SRAM (RCA, then TC5047AP or µPD445L) behind a TMC0591 | 59 | 239.29 |
 
 - **Steps and registers share the cells from opposite ends.** Program steps fill registers from the bottom (2 nibbles
   per step, units digit first, 8 steps per register); data registers count down from the top, Rnn = RAM[top − nn].
@@ -45,8 +45,9 @@ keycodes). Details: [../CPU/TMC0501-Registers.md](../CPU/TMC0501-Registers.md#co
 
 ## SCOM registers
 
-16 rows × 16 nibbles of scratch registers in the ROM chips: [../CPU/TMC0501-Registers.md](../CPU/TMC0501-Registers.md#scom-registers).
-Which chip holds them is an open question ([../Open-Questions.md](../Open-Questions.md)).
+16 rows × 16 nibbles: eight registers in each of the two DSCOM chips (TMC0582/0583, CD2400/CD2401), moved over the
+I/O bus [S:DM-TMC0580]. Use: [../CPU/TMC0501-Registers.md](../CPU/TMC0501-Registers.md#scom-registers); access:
+[../CPU/TMS0500-Bus.md](../CPU/TMS0500-Bus.md#scom-data-registers).
 
 ## Module memory
 

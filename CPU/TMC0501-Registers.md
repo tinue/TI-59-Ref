@@ -57,7 +57,8 @@ non-branch instruction. `PREG = 0` counts as "no jump" in the emulator (open on 
 
 ## SCOM registers
 
-16 rows × 16 nibbles of scratch registers in the ROM chips, not user-accessible, cleared at reset. The firmware's use
+16 rows × 16 nibbles of scratch registers, eight in each DSCOM chip ([TMS0500-Bus.md](TMS0500-Bus.md#scom-data-registers)), not
+user-accessible, cleared at reset. The firmware's use
 of every row: `TI-59-ROM/disasm/TI59-ROM-Guide.md` § "SCOM register map". Two rows with a fixed hardware-visible role:
 
 - **SCOM[9]** — module and partition bookkeeping: nibble 15 list-data flag; 6–5 current module program; 4–3 pending

@@ -17,7 +17,7 @@ serial bus. The TI-58 and TI-59 run the **same ROM**; the TI-58C has a revised R
 | Clock | 455 kHz resonator (TP0240-family chip) | 384 kHz resonator | DSCOM RC oscillator, ≈394 kHz base, varies per unit |
 | Instructions/s (running) | 14,219 | 12,000 | ≈12,300 |
 | Idle (display) mode | ÷ 4 | ÷ 4 | full speed |
-| User RAM | 120 registers (960 steps) | 60 registers (480 steps) | 60 registers + 4 raw cells (E000–E003) |
+| User RAM | 120 registers (960 steps), 4 × TMC0598 | 60 registers (480 steps), 2 × TMC0598 | 60 registers + 4 raw cells (E000–E003): 1 K × 4 CMOS SRAM behind a TMC0591 |
 | RAM access opcodes | `RAM.OP` | `RAM.OP` | `MEMWR` / `MEMRD` |
 | Default partition | 479.59 | 239.29 | 239.29 |
 | Card reader | yes (TMC0594; card switch at digit 10) | no (D7–KR veto, digit 10 open) | no |
@@ -26,7 +26,8 @@ serial bus. The TI-58 and TI-59 run the **same ROM**; the TI-58C has a revised R
 | Solid State Software module | yes (TMC0540 CROM) | yes | yes |
 | Step dispatch / module fetch (ROM) | `0837` / `082F` | same | `082B` / `0823` |
 
-Clock details: [Clocks.md](Clocks.md). Timing measured on real units: [../Measurements/](../Measurements/README.md).
+Every chip ID of the family, markings and revisions: [TMS0500-Chips.md](TMS0500-Chips.md); pinouts:
+[TMS0500-Pinouts.md](TMS0500-Pinouts.md). Clock details: [Clocks.md](Clocks.md). Timing measured on real units: [../Measurements/](../Measurements/README.md).
 
 ## ROM image
 
@@ -70,5 +71,5 @@ RAM layout, the partition (Op 17) and the four raw cells E000–E003 of the TI-5
 | Peripheral | Chip | Document |
 |---|---|---|
 | Magnetic card reader (TI-59 only) | TMC0594 | [../Card-Reader/](../Card-Reader/README.md) |
-| PC-100A / PC-100C printer cradle | TMC0250 printer/display chip; the PC-100, PC-100A and PC-100B also carry the TMC0561 and TMC0569 BROMs for the SR-52 and SR-56, removed in the PC-100C [S:DM-PC100] | [../Printer/](../Printer/README.md) |
+| PC-100A / PC-100C printer cradle | TMC0251 (TMC0250-type printer chip); the PC-100, PC-100A and PC-100B also carry the TMC0561 and TMC0569 BROMs for the SR-52 and SR-56, unused by the TI-59 and removed in the PC-100C [S:DM-TMC0250] [S:DM-TMC0594] | [../Printer/](../Printer/README.md) |
 | Solid State Software module | TMC0540 CROM | [../Modules/Solid-State-Modules.md](../Modules/Solid-State-Modules.md) |

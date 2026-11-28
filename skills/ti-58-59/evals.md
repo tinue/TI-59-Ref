@@ -23,3 +23,7 @@ session with the skill installed and check that the agent reaches the document w
 | 15 | What is HIR? | `Programming/HIR.md` |
 | 16 | How do I make a TI-58C measurement comparable with the emulator? | `Measurements/Methods-and-Units.md` |
 | 17 | Why does an invalid nibble stop the printer mid-line? | `Printer/Printer-Interrupt.md` |
+| 18 | What is a TMC0569, and which calculator uses it? | `Machines/TMS0500-Chips.md` |
+| 19 | Which pin of the TMC0598 selects the bank? | `Machines/TMS0500-Pinouts.md` |
+| 20 | What is sent on EXT in state times S3–S12? | `CPU/TMS0500-Bus.md` |
+| 21 | Which ROM code does the Allianz 2 module have? | `Machines/TMS0500-Chips.md` |

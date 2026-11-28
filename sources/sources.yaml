@@ -55,6 +55,34 @@ sources:
     rank: 4
     url: "http://www.datamath.org/Chips/TMC0594.htm"
     note: "Card speed 2.3 in/s nominal, 2.0-2.5 functional."
+  - id: DM-ICLIST
+    title: "Datamath Calculator Museum, IC list (TI calculator chips by family; TMS0500 table with type, year, calculators)"
+    rank: 4
+    url: "http://www.datamath.org/IC_List.htm"
+  - id: DM-TMS0500
+    title: "Datamath Calculator Museum, TMS0500 architecture (building blocks overview)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMS0500-CS.htm"
+  - id: DM-TMC0501E
+    title: "Datamath Calculator Museum, TMC0501E Enhanced Arithmetic Chip (pinout, supply, display)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0501E.htm"
+  - id: DM-TMC0590
+    title: "Datamath Calculator Museum, TMC0590 Continuous Memory Interface (TI-58C TMC0591, SRAM, supply)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0590.htm"
+  - id: DM-TMC0598
+    title: "Datamath Calculator Museum, TMC0598 Multi-Register Chip (TI-58/59 RAM, bank select)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0598.htm"
+  - id: DM-TMC0250
+    title: "Datamath Calculator Museum, TMC0250 Printer/Display Chip (TMC0251 in the PC-100 family)"
+    rank: 4
+    url: "http://www.datamath.org/Chips/TMC0250.htm"
+  - id: DM-MODULES
+    title: "Datamath Calculator Museum, Solid State Software Modules (standard, commercial, government; ROM codes)"
+    rank: 4
+    url: "http://www.datamath.org/Sci/WEDGE/Modules.htm"
   - id: DM-PC100
     title: "Datamath Calculator Museum, PC-100C printer cradle and the TMC0250 printer/display chip"
     rank: 4
